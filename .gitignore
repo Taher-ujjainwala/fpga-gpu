@@ -1,0 +1,41 @@
+# --- Vivado generated files (recreate the project with scripts/create_project.tcl) ---
+*.jou
+*.log
+*.str
+*.backup.jou
+*.backup.log
+.Xil/
+*.cache/
+*.hw/
+*.runs/
+*.sim/
+*.gen/
+*.ip_user_files/
+*.srcs/
+vivado*.zip
+vivado_pid*.str
+webtalk*
+*.xpr
+*.xsa
+*.dcp
+# simulation output
+*.vcd
+*.wdb
+xsim.dir/
+# bitstreams: attach them to a GitHub Release instead of committing
+*.bit
+*.bin
+# --- Python / outputs of the host scripts ---
+__pycache__/
+*.pyc
+.venv/
+fpga_board_capture*.png
+roundtrip_result.png
+returned_frame.bin
+*_capture*.png
+*_source.png
+# --- editor / OS ---
+.vscode/
+.idea/
+*.swp
+.DS_Store
